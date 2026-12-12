@@ -130,7 +130,7 @@ DIVIDE(
 ```text
 blinkit-sales-operations-powerbi/
 ├── raw_data/          # Source CSV datasets (orders, order items, products, customers, feedback)
-├── pbix/              # Completed Power BI Desktop report (.pbix)
+├── pbix/              # blinkit final report.pbix
 ├── screenshots/       # High-resolution dashboard exports (executive_overview.png, delivery_deep_dive.png)
 └── README.md          # End-to-end project documentation, data model, DAX, and insights
 ```
