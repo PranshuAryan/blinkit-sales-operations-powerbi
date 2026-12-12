@@ -11,10 +11,10 @@ An end-to-end, two-page interactive **Power BI** analytics solution built on Bli
 ### Dashboard Previews
 
 #### Page 1: Executive Sales & Operations Overview
-![Executive Overview](screenshots/executive_overview.png)
+![Executive Overview](screenshots/executive_overview.png.png)
 
 #### Page 2: Delivery & Feedback Deep Dive
-![Delivery & Feedback Deep Dive](screenshots/delivery_deep_dive.png)
+![Delivery & Feedback Deep Dive](screenshots/delivery_deep_dive.png.png)
 
 ---
 
